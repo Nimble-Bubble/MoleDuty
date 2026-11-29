@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://s4lilj7o5afg"]
+[gd_scene format=3 uid="uid://s4lilj7o5afg"]
 
 [ext_resource type="Script" uid="uid://ba5amhtk7txt6" path="res://Characters/Machines/BarnacleJonesJr.gd" id="1_1is2t"]
 [ext_resource type="Texture2D" uid="uid://d0jiv1vngpd6x" path="res://Characters/Machines/BarJoJrConcept.png" id="1_vh80x"]
@@ -9,7 +9,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("1_vh80x")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }]
@@ -20,17 +20,17 @@ radius = 256.0
 [sub_resource type="CircleShape2D" id="CircleShape2D_4ni5i"]
 radius = 8.0
 
-[node name="BarnacleJonesJr" type="CharacterBody2D"]
+[node name="BarnacleJonesJr" type="CharacterBody2D" unique_id=1630399122]
 floor_max_angle = 1.05243
 script = ExtResource("1_1is2t")
 
-[node name="BarJoJrConcept" type="AnimatedSprite2D" parent="."]
+[node name="BarJoJrConcept" type="AnimatedSprite2D" parent="." unique_id=657103911]
 sprite_frames = SubResource("SpriteFrames_1is2t")
 
-[node name="BarJoJrDetectRange" type="Area2D" parent="."]
+[node name="BarJoJrDetectRange" type="Area2D" parent="." unique_id=1137992944]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="BarJoJrDetectRange"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BarJoJrDetectRange" unique_id=1619122076]
 shape = SubResource("CircleShape2D_1is2t")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=369751186]
 shape = SubResource("CircleShape2D_4ni5i")
