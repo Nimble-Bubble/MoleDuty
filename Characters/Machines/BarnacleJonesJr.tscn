@@ -28,6 +28,7 @@ script = ExtResource("1_1is2t")
 sprite_frames = SubResource("SpriteFrames_1is2t")
 
 [node name="BarJoJrDetectRange" type="Area2D" parent="." unique_id=1137992944]
+visible = false
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="BarJoJrDetectRange" unique_id=1619122076]
 shape = SubResource("CircleShape2D_1is2t")
