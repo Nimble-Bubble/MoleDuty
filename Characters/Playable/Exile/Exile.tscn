@@ -345,6 +345,7 @@ stream = ExtResource("18_sjvte")
 stream = ExtResource("19_o0tw0")
 
 [node name="ExiLight" type="PointLight2D" parent="." unique_id=499822526]
+visible = false
 position = Vector2(0, -1)
 energy = 0.5
 range_layer_min = -110
