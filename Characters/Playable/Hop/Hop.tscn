@@ -1,4 +1,4 @@
-[gd_scene load_steps=41 format=3 uid="uid://70v34lvxbyvo"]
+[gd_scene format=3 uid="uid://70v34lvxbyvo"]
 
 [ext_resource type="Script" uid="uid://bcv2vp6s2n41n" path="res://Characters/Playable/Exile/Exile.gd" id="1_j8kny"]
 [ext_resource type="Texture2D" uid="uid://drrekw0bk2kly" path="res://Characters/Playable/Tester/testcharidle-sheet.png" id="2_ubjut"]
@@ -79,7 +79,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_m2ql7")
 }],
-"loop": true,
+"loop": 1,
 "name": &"dash",
 "speed": 5.0
 }, {
@@ -102,7 +102,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_2mgc3")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }, {
@@ -110,7 +110,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("3_i1wun")
 }],
-"loop": true,
+"loop": 1,
 "name": &"fall",
 "speed": 5.0
 }, {
@@ -118,7 +118,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("4_ml1nt")
 }],
-"loop": true,
+"loop": 1,
 "name": &"idle",
 "speed": 60.0
 }, {
@@ -126,7 +126,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("5_xn0u2")
 }],
-"loop": true,
+"loop": 1,
 "name": &"jump",
 "speed": 5.0
 }, {
@@ -134,7 +134,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("6_dkwsa")
 }],
-"loop": true,
+"loop": 1,
 "name": &"unarmedattackaerial",
 "speed": 5.0
 }, {
@@ -142,7 +142,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("7_qmd1q")
 }],
-"loop": true,
+"loop": 1,
 "name": &"unarmedattackdair",
 "speed": 5.0
 }, {
@@ -150,7 +150,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("8_hwlds")
 }],
-"loop": true,
+"loop": 1,
 "name": &"unarmedattackgrounded",
 "speed": 5.0
 }, {
@@ -167,7 +167,7 @@ animations = [{
 "duration": 5.0,
 "texture": SubResource("AtlasTexture_twba6")
 }],
-"loop": true,
+"loop": 1,
 "name": &"walk",
 "speed": 60.0
 }, {
@@ -175,7 +175,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("10_hk31s")
 }],
-"loop": true,
+"loop": 1,
 "name": &"wallclimb",
 "speed": 5.0
 }]
@@ -188,7 +188,7 @@ _data = {
 &"walk": SubResource("Animation_hglhb")
 }
 
-[node name="Hop" type="CharacterBody2D" groups=["Player"]]
+[node name="Hop" type="CharacterBody2D" unique_id=1689829257 groups=["Player"]]
 collision_layer = 3
 floor_max_angle = 1.0472
 floor_snap_length = 0.1
@@ -196,13 +196,13 @@ platform_floor_layers = 4294901763
 platform_wall_layers = 3
 script = ExtResource("1_j8kny")
 
-[node name="Camera2D" type="Camera2D" parent="."]
+[node name="Camera2D" type="Camera2D" parent="." unique_id=207225003]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=411318026]
 position = Vector2(0, 1)
 shape = SubResource("RectangleShape2D_83s8r")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1187904323]
 light_mask = 2
 visibility_layer = 3
 position = Vector2(0, -6)
@@ -210,52 +210,52 @@ sprite_frames = SubResource("SpriteFrames_a4yyl")
 animation = &"idle"
 offset = Vector2(0, -1)
 
-[node name="Jumpsound" type="AudioStreamPlayer2D" parent="."]
+[node name="Jumpsound" type="AudioStreamPlayer2D" parent="." unique_id=82836228]
 stream = ExtResource("11_hl5y4")
 volume_db = -10.0
 max_polyphony = 5
 
-[node name="Dashsound" type="AudioStreamPlayer2D" parent="."]
+[node name="Dashsound" type="AudioStreamPlayer2D" parent="." unique_id=1783395022]
 stream = ExtResource("12_f7ndn")
 volume_db = -10.0
 max_polyphony = 5
 
-[node name="ToggleDash" type="AudioStreamPlayer" parent="."]
+[node name="ToggleDash" type="AudioStreamPlayer" parent="." unique_id=930275602]
 stream = ExtResource("13_f3g6b")
 
-[node name="DashUnlock" type="AudioStreamPlayer2D" parent="."]
+[node name="DashUnlock" type="AudioStreamPlayer2D" parent="." unique_id=536746375]
 stream = ExtResource("14_56npj")
 volume_db = -10.0
 
-[node name="WallClimbUnlock" type="AudioStreamPlayer2D" parent="."]
+[node name="WallClimbUnlock" type="AudioStreamPlayer2D" parent="." unique_id=6450740]
 stream = ExtResource("15_gv2va")
 volume_db = -10.0
 
-[node name="SlideUnlock" type="AudioStreamPlayer2D" parent="."]
+[node name="SlideUnlock" type="AudioStreamPlayer2D" parent="." unique_id=853818975]
 stream = ExtResource("16_2ls3x")
 volume_db = -10.0
 
-[node name="SlamUnlock" type="AudioStreamPlayer2D" parent="."]
+[node name="SlamUnlock" type="AudioStreamPlayer2D" parent="." unique_id=1769813889]
 stream = ExtResource("17_cbv36")
 volume_db = -10.0
 
-[node name="AirJumpUnlock" type="AudioStreamPlayer2D" parent="."]
+[node name="AirJumpUnlock" type="AudioStreamPlayer2D" parent="." unique_id=1920925402]
 stream = ExtResource("18_xvgg3")
 volume_db = -10.0
 
-[node name="Airjumpsound" type="AudioStreamPlayer2D" parent="."]
+[node name="Airjumpsound" type="AudioStreamPlayer2D" parent="." unique_id=1118731380]
 stream = ExtResource("19_w0guq")
 volume_db = -10.0
 
-[node name="Painsound" type="AudioStreamPlayer2D" parent="."]
+[node name="Painsound" type="AudioStreamPlayer2D" parent="." unique_id=1867745520]
 stream = ExtResource("20_5fbrq")
 volume_db = -10.0
 
-[node name="DashOKIndicator" type="Sprite2D" parent="."]
+[node name="DashOKIndicator" type="Sprite2D" parent="." unique_id=1935796485]
 visible = false
 texture = ExtResource("21_0nhyb")
 
-[node name="VelDebug" type="Label" parent="."]
+[node name="VelDebug" type="Label" parent="." unique_id=1752637230]
 visible = false
 offset_left = -44.0
 offset_top = -123.0
@@ -264,13 +264,13 @@ text = "VelX:
 VelY:
 Dash:"
 
-[node name="DashLabel" type="Label" parent="."]
+[node name="DashLabel" type="Label" parent="." unique_id=830184061]
 visible = false
 offset_top = -69.0
 offset_right = 40.0
 offset_bottom = -46.0
 
-[node name="VelXLabel" type="Label" parent="."]
+[node name="VelXLabel" type="Label" parent="." unique_id=1130001440]
 visible = false
 offset_left = -20.0
 offset_top = -40.0
@@ -278,7 +278,7 @@ offset_right = 20.0
 offset_bottom = -17.0
 horizontal_alignment = 1
 
-[node name="VelYLabel" type="Label" parent="."]
+[node name="VelYLabel" type="Label" parent="." unique_id=1390861840]
 visible = false
 offset_left = -20.0
 offset_top = -52.0
@@ -286,13 +286,13 @@ offset_right = 20.0
 offset_bottom = -29.0
 horizontal_alignment = 1
 
-[node name="ZoomIn" type="AudioStreamPlayer2D" parent="."]
+[node name="ZoomIn" type="AudioStreamPlayer2D" parent="." unique_id=78634395]
 stream = ExtResource("22_o5afj")
 
-[node name="ZoomOut" type="AudioStreamPlayer2D" parent="."]
+[node name="ZoomOut" type="AudioStreamPlayer2D" parent="." unique_id=1693564195]
 stream = ExtResource("23_31an5")
 
-[node name="ExiLight" type="PointLight2D" parent="."]
+[node name="ExiLight" type="PointLight2D" parent="." unique_id=1586062616]
 visible = false
 position = Vector2(0, -8)
 energy = 0.5
@@ -302,10 +302,8 @@ shadow_enabled = true
 texture = ExtResource("24_m2cuw")
 texture_scale = 0.25
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_x4dg1")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1001986358]
+libraries/ = SubResource("AnimationLibrary_x4dg1")
 
-[node name="FlashlightToggle" type="AudioStreamPlayer2D" parent="."]
+[node name="FlashlightToggle" type="AudioStreamPlayer2D" parent="." unique_id=1851396443]
 stream = ExtResource("25_7ak4q")

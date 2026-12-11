@@ -1,4 +1,4 @@
-[gd_scene load_steps=4 format=3 uid="uid://c1f21i36wtgr7"]
+[gd_scene format=3 uid="uid://c1f21i36wtgr7"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_0d5m1"]
 
@@ -7,9 +7,9 @@ size = Vector3(100, 1, 100)
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_c1w1f"]
 
-[node name="CE_testelec" type="Node3D"]
+[node name="CE_testelec" type="Node3D" unique_id=749879122]
 
-[node name="StaticBody3D" type="StaticBody3D" parent="."]
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=732192365]
 collision_layer = 15
 collision_mask = 15
 axis_lock_linear_x = true
@@ -17,17 +17,17 @@ axis_lock_linear_y = true
 axis_lock_linear_z = true
 physics_material_override = SubResource("PhysicsMaterial_0d5m1")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=535994851]
 shape = SubResource("BoxShape3D_0d5m1")
 debug_color = Color(0.87, 0.87, 0.87, 0.419608)
 
-[node name="CSGBox3D" type="CSGBox3D" parent="StaticBody3D"]
+[node name="CSGBox3D" type="CSGBox3D" parent="StaticBody3D" unique_id=185072414]
 size = Vector3(100, 1, 100)
 
-[node name="CharacterBody3D" type="CharacterBody3D" parent="."]
+[node name="CharacterBody3D" type="CharacterBody3D" parent="." unique_id=954524918]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.52716, 0)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D" unique_id=684687673]
 shape = SubResource("CapsuleShape3D_c1w1f")
 
-[node name="Camera3D" type="Camera3D" parent="CharacterBody3D"]
+[node name="Camera3D" type="Camera3D" parent="CharacterBody3D" unique_id=894583698]

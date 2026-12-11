@@ -1,18 +1,18 @@
-[gd_scene load_steps=3 format=3 uid="uid://ds8qkvcdt70u8"]
+[gd_scene format=3 uid="uid://ds8qkvcdt70u8"]
 
 [ext_resource type="Texture2D" uid="uid://blm6fju0smyy5" path="res://Objects/Dynamic/2x1LightSuspended.png" id="1_0q4v8"]
 [ext_resource type="Texture2D" uid="uid://deu45ofmbksu2" path="res://Assets/Lights/RadialGradientLight1.png" id="2_rbqmw"]
 
-[node name="2x1LightSuspendedYellow" type="Node2D"]
+[node name="2x1LightSuspendedYellow" type="Node2D" unique_id=297809622]
 
-[node name="2x1LightSuspended" type="Sprite2D" parent="."]
+[node name="2x1LightSuspended" type="Sprite2D" parent="." unique_id=305774766]
 modulate = Color(0.501407, 0.501406, 0.501406, 1)
 z_index = -1
 texture = ExtResource("1_0q4v8")
 vframes = 8
 frame = 2
 
-[node name="PointLight2D" type="PointLight2D" parent="."]
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=1292466057]
 position = Vector2(0, 16)
 color = Color(1, 0.875, 0.5, 1)
 shadow_enabled = true
