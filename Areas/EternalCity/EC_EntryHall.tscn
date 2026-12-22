@@ -1,0 +1,22 @@
+[gd_scene format=4 uid="uid://ded3tvnusf24c"]
+
+[ext_resource type="TileSet" uid="uid://1l4qioafkrl3" path="res://Terrain/Tilesets/TurbulentWhisperTileset.tres" id="1_bajh5"]
+[ext_resource type="PackedScene" uid="uid://dqvv36meum2rq" path="res://Characters/Playable/Exile/Exile.tscn" id="2_xtdum"]
+
+[node name="EC_EntryHall" type="Node2D" unique_id=1137182887]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=605267425]
+position = Vector2(132, 579)
+tile_map_data = PackedByteArray("AAD4/wAA0AcBAAcAAAD5/wAA0AcHAAsAAAD6/wAA0AcHAAsAAAD7/wAA0AcHAAsAAAD8/wAA0AcHAAsAAAD9/wAA0AcHAAsAAAD+/wAA0AcHAAsAAAD//wAA0AcHAAsAAAAAAAAA0AcHAAsAAAABAAAA0AcHAAsAAAACAAAA0AcHAAsAAAADAAAA0AcHAAsAAAAEAAAA0AcHAAsAAAAFAAAA0AcHAAsAAAAGAAAA0AcHAAsAAAAHAAAA0AcHAAsAAAAIAAAA0AcHAAsAAAAJAAAA0AcHAAsAAAAKAAAA0AcHAAsAAAALAAAA0AcHAAsAAAAMAAAA0AcHAAsAAAANAAAA0AcHAAsAAAAOAAAA0AcHAAsAAAAPAAAA0AcHAAsAAAAQAAAA0AcHAAsAAAARAAAA0AcHAAsAAAASAAAA0AcHAAsAAAATAAAA0AcHAAsAAAAUAAAA0AcHAAsAAAAVAAAA0AcHAAsAAAAWAAAA0AcHAAsAAAAXAAAA0AcHAAsAAAAYAAAA0AcBAAcAAAA=")
+tile_set = ExtResource("1_bajh5")
+
+[node name="Exile" parent="." unique_id=1270810480 instance=ExtResource("2_xtdum")]
+position = Vector2(67, 556)
+
+[node name="Label" type="Label" parent="Exile" unique_id=624217717]
+offset_left = 62.0
+offset_top = -81.0
+offset_right = 63.0
+offset_bottom = -64.0
+text = "This is where the Nothingsound-Eternal City connection leads. 
+Sort of a formal entry into the city, with reception and various utilties."
