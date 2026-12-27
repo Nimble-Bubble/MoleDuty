@@ -304,7 +304,7 @@ stream = ExtResource("13_q0ap7")
 volume_db = -10.0
 
 [node name="DashOKIndicator" type="Sprite2D" parent="." unique_id=186266514]
-visible = false
+self_modulate = Color(1, 1, 1, 0)
 texture = ExtResource("14_i3dp3")
 
 [node name="VelDebug" type="Label" parent="." unique_id=28156034]

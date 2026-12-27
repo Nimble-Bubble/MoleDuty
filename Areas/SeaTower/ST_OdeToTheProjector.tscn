@@ -7,6 +7,11 @@
 [node name="ST_OdeToTheProjector" type="Node2D" unique_id=434877885]
 
 [node name="CharacterBody2D" parent="." unique_id=766552583 instance=ExtResource("1_wn0i0")]
+canDash = 1
+canClimb = 1
+canSlide = 1
+canSlam = 1
+canAirJump = 1
 
 [node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=1789980683]
 z_index = -10

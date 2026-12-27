@@ -59,6 +59,13 @@ func fadeOut():
 	await tweenOut.finished;
 	tweenOut.kill();
 	
+func dashOut():
+	var dashtweenOut = get_tree().create_tween()
+	dashtweenOut.tween_property($DashOKIndicator, "self_modulate:a", 0, 0.25);
+	dashtweenOut.play();
+	await dashtweenOut.finished;
+	dashtweenOut.kill();
+	
 func _physics_process(delta):
 	#if ($CanvasLayer/SceneFade.self_modulate.a < 1 && currentHealth > 0):
 		#$CanvasLayer/SceneFade.self_modulate.a += 0.02;
@@ -160,7 +167,10 @@ func _physics_process(delta):
 		#if dashTimer == 0:
 			#$DashOKIndicator.hidden = true;
 		if dashTimer == 1:
+			$DashOKIndicator.self_modulate.a = 1;
 			$Airjumpsound.play();
+		if dashTimer < 1 and $DashOKIndicator.self_modulate.a == 1:
+			dashOut();
 		if dashTimer > 135 and velocity.y > 0:
 			velocity.y = 0;
 		if Input.is_action_just_pressed("p1dash"):
