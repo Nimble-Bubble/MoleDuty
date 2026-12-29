@@ -30,6 +30,8 @@ class_name Exile
 @export var enterVelocityX = 0;
 @export var enterVelocityY = 0;
 static var inLiquid = 0;
+var stepi;
+var steprand;
 var isImmune = 0; 
 var immuneTime = 0;
 
@@ -38,6 +40,7 @@ func _init():
 	dashTimer = 0;
 	#canDash = 0;
 func _ready():
+	stepi = 9;
 	$CanvasLayer/SceneFade.visible = true;
 	$CanvasLayer/HealthBar.visible = true;
 	$CanvasLayer/ManaBar.visible = true;
@@ -189,6 +192,23 @@ func _physics_process(delta):
 			else:
 				$Painsound.play();
 	
+	if is_on_floor() and abs(velocity.x) > 0:
+		if Input.is_action_pressed("p1left") or Input.is_action_pressed("p1right"):
+			stepi += 1;
+			if Input.is_action_just_pressed("p1left") or Input.is_action_just_pressed("p1right"):
+				stepi = 14;
+			if (stepi >= 15):
+				steprand = randi() % 4
+				match steprand:
+					0:
+						$Step1.play();
+					1:
+						$Step2.play();
+					2:
+						$Step3.play();
+					3:
+						$Step4.play();
+				stepi = 0;
 	if is_on_floor() and !Input.is_action_pressed("p1left") and !Input.is_action_pressed("p1right"):
 		if (dashTimer < 1 or dashTimer > 60):
 			velocity.x *= 0.5;
@@ -212,6 +232,17 @@ func _physics_process(delta):
 	if Input.is_action_just_pressed("p1jump") and jumpsLeft > 0:
 		if is_on_floor or is_on_wall:
 			$Jumpsound.play();
+			if is_on_floor:
+				steprand = randi() % 4
+				match steprand:
+					0:
+						$Step1.play();
+					1:
+						$Step2.play();
+					2:
+						$Step3.play();
+					3:
+						$Step4.play();
 			#You can perform a "flip" (note: character does not flip visually) by turning and quickly jumping.
 			#A "flip" can go farther than a normal jump.
 			if Input.is_action_pressed("p1left") and velocity.x > 0 and !Input.is_action_pressed("p1right"):
@@ -276,6 +307,20 @@ func _physics_process(delta):
 	frame_selector();
 	#frame_selector2 runs after frame_selector, so it's kind of a priority thing
 	frame_selector2();
+func step_sound():
+	stepi += 1;
+	if (stepi >= 5):
+		steprand = randi() % 4
+		match steprand:
+			1:
+				$Step1.play();
+			2:
+				$Step2.play();
+			3:
+				$Step3.play();
+			4:
+				$Step4.play();
+		stepi = 0;
 func damage_player(howMuchDamage, howMuchImmunity):
 	if (isImmune == 0):
 		currentHealth -= howMuchDamage;
