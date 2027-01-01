@@ -255,18 +255,22 @@ script = ExtResource("1_ya1qa")
 
 [node name="Step1" type="AudioStreamPlayer2D" parent="." unique_id=322626563]
 stream = ExtResource("2_kjynr")
+volume_db = -10.0
 max_polyphony = 5
 
 [node name="Step2" type="AudioStreamPlayer2D" parent="." unique_id=1083977355]
 stream = ExtResource("3_qrni0")
+volume_db = -10.0
 max_polyphony = 5
 
 [node name="Step3" type="AudioStreamPlayer2D" parent="." unique_id=1439246213]
 stream = ExtResource("4_rji7r")
+volume_db = -10.0
 max_polyphony = 5
 
 [node name="Step4" type="AudioStreamPlayer2D" parent="." unique_id=2009986424]
 stream = ExtResource("5_keh7r")
+volume_db = -10.0
 max_polyphony = 5
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=457365459]
